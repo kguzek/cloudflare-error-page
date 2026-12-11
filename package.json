@@ -14,7 +14,7 @@
 		"@types/node": "^22.20.7",
 		"prettier": "^3.10.2",
 		"typescript": "^5.9.3",
-		"wrangler": "^4.171.0"
+		"wrangler": "^4.171.1"
 	},
 	"allowScripts": {
 		"esbuild": false,
